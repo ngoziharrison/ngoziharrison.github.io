@@ -265,6 +265,14 @@
   },
   {
     "name": "index.html",
+    "path": "Conferences/2026/categorical-information-science/index.html",
+    "url": "https://ngoziharrison.github.io/ngozi-presentations/Conferences/2026/categorical-information-science/index.html",
+    "type": "Conferences",
+    "year": "2026",
+    "class": "categorical-information-science"
+  },
+  {
+    "name": "index.html",
     "path": "Conferences/2026/ml-hesitant/index.html",
     "url": "https://ngoziharrison.github.io/ngozi-presentations/Conferences/2026/ml-hesitant/index.html",
     "type": "Conferences",
